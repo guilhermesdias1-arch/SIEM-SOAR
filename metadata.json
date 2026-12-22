@@ -1,0 +1,6 @@
+{
+  "name": "SentinelSOC Blueprint",
+  "description": "Projeto arquitetural completo de laboratório SIEM/SOAR com Microsoft Sentinel e Defender XDR para 50 endpoints, Entra ID e servidor Linux em tenant trial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
